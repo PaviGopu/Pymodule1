@@ -29,3 +29,4 @@ print("d is",d)
 <img width="695" height="247" alt="Screenshot 2026-12-11 101050" src="https://github.com/user-attachments/assets/949d109c-9210-4579-af06-252ac9139ba5" />
 
 ## Result
+Thus the python program to evaluates and prints the result of boolean and arithmetic expressions is successfully done.
